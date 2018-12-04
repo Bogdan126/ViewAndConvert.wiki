@@ -1,0 +1,3 @@
+The program is in its basic form with only the functionality of reading and visualizing the signals, or fragments of signals taken from MIT-BIH Arrythmia Database. In the future, it shall be able to visualize the signals from MIMIC-III Database files and convert all of them to three different formats- HDF5, XDF and TXT. 
+
+Warning: This program is currently being worked and it's advisable not to use it careless before it's finished as it may cause harm to the system it's running on if used incorrectly.
